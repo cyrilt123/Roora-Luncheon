@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  /* Primary Colors */
+  --color-primary: #6f240a;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #8e3a1f;
+  --color-on-primary-container: #ffb8a3;
+  --color-inverse-primary: #ffb59f;
+
+  /* Secondary Colors */
+  --color-secondary: #735c00;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fed65b;
+  --color-on-secondary-container: #745c00;
+
+  /* Tertiary Colors */
+  --color-tertiary: #543532;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #6e4b49;
+  --color-on-tertiary-container: #ecbdba;
+
+  /* Surfaces & Backgrounds */
+  --color-background: #fdf9f4;
+  --color-on-background: #1c1c19;
+  --color-surface: #fdf9f4;
+  --color-on-surface: #1c1c19;
+  --color-surface-variant: #e6e2dd;
+  --color-on-surface-variant: #55423d;
+  --color-inverse-surface: #31302d;
+  --color-inverse-on-surface: #f4f0eb;
+  --color-outline: #89726c;
+  --color-outline-variant: #dcc1b9;
+
+  /* Surface Container Hierarchy */
+  --color-surface-dim: #ddd9d5;
+  --color-surface-bright: #fdf9f4;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f7f3ee;
+  --color-surface-container: #f1ede8;
+  --color-surface-container-high: #ebe8e3;
+  --color-surface-container-highest: #e6e2dd;
+
+  /* Error Colors */
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+}
+
+.pattern-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%236f240a' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.pattern-bar {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='12' viewBox='0 0 40 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 6l6-6h8l-6 6 6 6H6l-6-6zm20 0l6-6h8l-6 6 6 6h-8l-6-6z' fill='%23735c00' fill-opacity='0.15' fill-rule='evenodd'/%3E%3C/svg%3E");
+  height: 12px;
+  width: 100%;
+}
+
+/* Custom scroll smooth and transitions */
+html {
+  scroll-behavior: smooth;
+}
+

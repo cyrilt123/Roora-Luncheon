@@ -1,0 +1,6 @@
+{
+  "name": "Cyril & Gitry Wedding Invitation",
+  "description": "A beautiful, premium digital wedding invitation and celebration of heritage for Cyril and Gitry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
